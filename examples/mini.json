@@ -1,0 +1,328 @@
+{
+  "description": "仅供接口检查。基地、引文、课标编号、坐标、费用及画像均为虚构。",
+  "bases": [
+    {
+      "id": "B1",
+      "name": "材料观察室",
+      "gps": [30.3,118.1],
+      "prefecture": "X",
+      "windows": [
+        [15,500]
+      ],
+      "capacity": 50
+    },
+    {
+      "id": "B2",
+      "name": "手作工坊",
+      "gps": [30.34,118.14999999999999],
+      "prefecture": "X",
+      "windows": [
+        [15,500]
+      ],
+      "capacity": 55
+    },
+    {
+      "id": "B3",
+      "name": "纸艺教室",
+      "gps": [30.38,118.19999999999999],
+      "prefecture": "X",
+      "windows": [
+        [15,500]
+      ],
+      "capacity": 60
+    },
+    {
+      "id": "B4",
+      "name": "户外观察点",
+      "gps": [30.42,118.25],
+      "prefecture": "Y",
+      "windows": [
+        [15,500]
+      ],
+      "capacity": 65
+    },
+    {
+      "id": "B5",
+      "name": "资料陈列室",
+      "gps": [30.46,118.3],
+      "prefecture": "Y",
+      "windows": [
+        [15,500]
+      ],
+      "capacity": 70
+    }
+  ],
+  "activities": [
+    {
+      "id": "fibres",
+      "base": "B1",
+      "name": "纤维辨认",
+      "minutes": 60,
+      "minimum": 45,
+      "cents": 1200,
+      "grades": [4,5,6,7,8,9],
+      "risk": 0.2,
+      "per_teacher": 15,
+      "demand": [0.65,0.1],
+      "kinetic": false,
+      "reflective": true,
+      "outdoor": false,
+      "affordance": [0.15,0.9,0.05,0.48,0.2]
+    },
+    {
+      "id": "craft",
+      "base": "B2",
+      "name": "抄纸操作",
+      "minutes": 60,
+      "minimum": 45,
+      "cents": 3400,
+      "grades": [4,5,6,7,8,9],
+      "risk": 0.2,
+      "per_teacher": 15,
+      "demand": [0.37,0.6],
+      "kinetic": true,
+      "reflective": false,
+      "outdoor": true,
+      "affordance": [0.3,0.75,0.46,0.85,0.92]
+    },
+    {
+      "id": "print",
+      "base": "B3",
+      "name": "纸面拓印",
+      "minutes": 60,
+      "minimum": 45,
+      "cents": 1700,
+      "grades": [4,5,6,7,8,9],
+      "risk": 0.2,
+      "per_teacher": 15,
+      "demand": [0.48,0.45],
+      "kinetic": true,
+      "reflective": false,
+      "outdoor": false,
+      "affordance": [0.2,0.68,0.2,0.95,0.75]
+    },
+    {
+      "id": "walk",
+      "base": "B4",
+      "name": "路线标记",
+      "minutes": 60,
+      "minimum": 45,
+      "cents": 600,
+      "grades": [4,5,6,7,8,9],
+      "risk": 0.2,
+      "per_teacher": 15,
+      "demand": [0.16,0.84],
+      "kinetic": true,
+      "reflective": false,
+      "outdoor": true,
+      "affordance": [0.65,0.45,0.85,0.25,0.4]
+    },
+    {
+      "id": "archive",
+      "base": "B5",
+      "name": "样册比较",
+      "minutes": 60,
+      "minimum": 45,
+      "cents": 1350,
+      "grades": [4,5,6,7,8,9],
+      "risk": 0.2,
+      "per_teacher": 15,
+      "demand": [0.76,0.14],
+      "kinetic": false,
+      "reflective": true,
+      "outdoor": false,
+      "affordance": [0.3,0.83,0.12,0.71,0.23]
+    }
+  ],
+  "concepts": [
+    {
+      "code": "K1",
+      "subject": "科学",
+      "bloom": 1,
+      "prereqs": []
+    },
+    {
+      "code": "K2",
+      "subject": "劳动",
+      "bloom": 3,
+      "prereqs": ["K1"]
+    },
+    {
+      "code": "K3",
+      "subject": "体育",
+      "bloom": 2,
+      "prereqs": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "P1",
+      "culture": "示例材料1",
+      "source": "虚构教学样卡 / 1",
+      "quote": "样卡中的长纤维与短纤维分列两栏。"
+    },
+    {
+      "id": "P2",
+      "culture": "示例材料2",
+      "source": "虚构教学样卡 / 2",
+      "quote": "先将纸帘浸入槽中，再平稳抬起。"
+    },
+    {
+      "id": "P3",
+      "culture": "示例材料3",
+      "source": "虚构教学样卡 / 3",
+      "quote": "同一块纹板可在两种纸面上留下拓印。"
+    },
+    {
+      "id": "P4",
+      "culture": "示例材料4",
+      "source": "虚构教学样卡 / 4",
+      "quote": "小组轮流记录路线转折点。"
+    },
+    {
+      "id": "P5",
+      "culture": "示例材料5",
+      "source": "虚构教学样卡 / 5",
+      "quote": "样册用侧光照片记录纸面的纹理。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "H1",
+      "activity": "fibres",
+      "concepts": ["K1"],
+      "axes": ["Z","M"],
+      "psi": [
+        [0,0,0,0,0],
+        [0,0,0,0.5,0],
+        [0,0,0,0,0],
+        [0,0.5,0,0,0],
+        [0,0,0,0,0]
+      ],
+      "spans": ["P1"]
+    },
+    {
+      "id": "H2",
+      "activity": "craft",
+      "concepts": ["K2"],
+      "axes": ["Z","M","L"],
+      "psi": [
+        [0,0,0,0,0],
+        [0,0,0,0.5,0.6],
+        [0,0,0,0,0],
+        [0,0.5,0,0,0.8],
+        [0,0.6,0,0.8,0]
+      ],
+      "spans": ["P2"]
+    },
+    {
+      "id": "H3",
+      "activity": "print",
+      "concepts": ["K2"],
+      "axes": ["Z","M","L"],
+      "psi": [
+        [0,0,0,0,0],
+        [0,0,0,0.5,0.6],
+        [0,0,0,0,0],
+        [0,0.5,0,0,0.8],
+        [0,0.6,0,0.8,0]
+      ],
+      "spans": ["P3"]
+    },
+    {
+      "id": "H4",
+      "activity": "walk",
+      "concepts": ["K3"],
+      "axes": ["D","T"],
+      "psi": [
+        [0,0,0.3,0,0],
+        [0,0,0,0,0],
+        [0.3,0,0,0,0],
+        [0,0,0,0,0],
+        [0,0,0,0,0]
+      ],
+      "spans": ["P4"]
+    },
+    {
+      "id": "H5",
+      "activity": "archive",
+      "concepts": ["K1"],
+      "axes": ["Z","M"],
+      "psi": [
+        [0,0,0,0,0],
+        [0,0,0,0.5,0],
+        [0,0,0,0,0],
+        [0,0.5,0,0,0],
+        [0,0,0,0,0]
+      ],
+      "spans": ["P5"]
+    }
+  ],
+  "roads": [
+    ["school","B1",13],
+    ["school","B2",16],
+    ["school","B3",19],
+    ["school","B4",22],
+    ["school","B5",25],
+    ["B1","school",15],
+    ["B1","B2",13],
+    ["B1","B3",16],
+    ["B1","B4",19],
+    ["B1","B5",22],
+    ["B2","school",18],
+    ["B2","B1",15],
+    ["B2","B3",13],
+    ["B2","B4",16],
+    ["B2","B5",19],
+    ["B3","school",21],
+    ["B3","B1",18],
+    ["B3","B2",15],
+    ["B3","B4",13],
+    ["B3","B5",16],
+    ["B4","school",24],
+    ["B4","B1",21],
+    ["B4","B2",18],
+    ["B4","B3",15],
+    ["B4","B5",13],
+    ["B5","school",27],
+    ["B5","B1",24],
+    ["B5","B2",21],
+    ["B5","B3",18],
+    ["B5","B4",15]
+  ],
+  "request": {
+    "start": "school",
+    "end": "school",
+    "grade": 5,
+    "students": 32,
+    "teachers": 3,
+    "target": [0.15,0.3,0.15,0.2,0.2],
+    "groups": [
+      [
+        [0.2,0.4,0.3,0.3,0.4],
+        1
+      ],
+      [
+        [0.3,0.5,0.4,0.3,0.6],
+        1.1
+      ],
+      [
+        [0.5,0.5,0.3,0.2,0.3],
+        0.9
+      ],
+      [
+        [0.3,0.35,0.2,0.5,0.75],
+        0.8
+      ]
+    ],
+    "risk_cap": 0.4,
+    "budget": 13000,
+    "horizon": 540,
+    "breaks": [
+      [210,270]
+    ],
+    "known": [],
+    "theme": ["K2"],
+    "stops": 3
+  }
+}
