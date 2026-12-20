@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "pentakg-plan"
 version = "0.1.0"
 description = "Architecture reconstruction of PentaKG-Plan for educational itineraries"
+authors = [{ name = "Haifeng Wang" }]
 requires-python = ">=3.10,<3.13"
 dynamic = ["dependencies"]
 

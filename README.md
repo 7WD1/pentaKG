@@ -4,6 +4,8 @@
 
 ### Fatigue-Aware Neuro-Symbolic Planning on Dual-Manifold Hyperbolic Knowledge Graphs
 
+<p><strong>Haifeng Wang</strong> &nbsp;·&nbsp; Department of Architectural Engineering, Huaibei Vocational and Technical College</p>
+
 [![Python](https://img.shields.io/badge/Python-3.10%20--%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![OR-Tools](https://img.shields.io/badge/OR--Tools-CP--SAT%209.11-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/optimization)
@@ -32,12 +34,12 @@
 
 ## Overview
 
-Designing multi-day interdisciplinary study tours requires jointly satisfying curriculum prerequisite DAGs, multi-dimensional Five-Education integration ($\mathsf{D}/\mathsf{Z}/\mathsf{T}/\mathsf{M}/\mathsf{L}$ — Moral, Intellectual, Physical, Aesthetic, Labor), real-world transit windows, group safety and budget limits, and coupled cognitive–physical student fatigue.
+Designing multi-day interdisciplinary study tours requires jointly satisfying curriculum prerequisite DAGs, multi-dimensional Five-Education integration ($`\mathsf{D}/\mathsf{Z}/\mathsf{T}/\mathsf{M}/\mathsf{L}`$ — Moral, Intellectual, Physical, Aesthetic, Labor), real-world transit windows, group safety and budget limits, and coupled cognitive–physical student fatigue.
 
 **PentaKG-Plan** unifies geometric deep learning with formal constraint programming in a four-tier neuro-symbolic pipeline:
 
-- **Higher-Order Hypergraph Modeling (`PE-STHKG`)** — Represents venues, embodied activities, curriculum standards, cultural provenance spans, and cross-education synergy tensors $\mathbf{\Psi}_h \in \mathbb{R}_+^{5 \times 5}$.
-- **Dual-Manifold Representation Learning (`HHE-HRL`)** — Embeds hierarchical pedagogical–cultural structures on a learnable-curvature Poincaré ball $\mathbb{B}_c^d$ with entailment-cone prerequisite margins, encodes road networks via multi-scale Fourier graph attention (`FS-GNN`), and aligns both geometries in the origin tangent space $\mathcal{T}_{\mathbf{0}}\mathbb{B}_c^d$.
+- **Higher-Order Hypergraph Modeling (`PE-STHKG`)** — Represents venues, embodied activities, curriculum standards, cultural provenance spans, and cross-education synergy tensors $`\mathbf{\Psi}_h \in \mathbb{R}_+^{5 \times 5}`$.
+- **Dual-Manifold Representation Learning (`HHE-HRL`)** — Embeds hierarchical pedagogical–cultural structures on a learnable-curvature Poincaré ball $`\mathbb{B}_c^d`$ with entailment-cone prerequisite margins, encodes road networks via multi-scale Fourier graph attention (`FS-GNN`), and aligns both geometries in the origin tangent space $`\mathcal{T}_{\mathbf{0}}\mathbb{B}_c^d`$.
 - **Fatigue-Aware Neuro-Symbolic Search (`DF-NSPP`)** — Combines a Transformer policy prior, bidirectional cognitive–physical fatigue dynamics, multi-objective evolutionary Pareto search (`MOEA/D`), and exact `OR-Tools CP-SAT` verification with minimal unsatisfiable subset (`MUS`) diagnostics and live disruption repair.
 - **Evidence-Grounded Explanations (`EG-CPEE`)** — Produces provenance-verified teacher guides, student prompts, verbatim citation checks, and quantitative Pareto counterfactual comparisons.
 
@@ -107,7 +109,7 @@ Full equation-by-equation traceability (Equations 1–17, Algorithm 1, and Table
 | **C1** | Venue opening time windows & weather/closure masks | **C5** | Safety risk ceiling & teacher-to-student supervision ratio |
 | **C2** | Directed road/rail transit lower bounds & total duration | **C6** | Per-student cumulative cost budget ceiling |
 | **C3** | Mandatory meal, midday rest, and overnight intervals | **C7** | Curriculum prerequisite DAG ordering (`PREREQ`) |
-| **C4** | Venue carrying capacity $\ge$ cohort size | **C8** | Grade-band suitability across K–12 cohorts |
+| **C4** | Venue carrying capacity ≥ cohort size | **C8** | Grade-band suitability across K–12 cohorts |
 
 ---
 
